@@ -1,0 +1,6 @@
+{
+  "insecure-registries": [
+    "10.12.3.232:80"
+  ],
+  "experimental": false
+} 
